@@ -295,7 +295,7 @@ public class RestClient {
             request.setHeader("Content-Length", String.valueOf(data.length));
             request.setHeader("Content-Type", JSON_UTF_8);
             setAuthHeaders(request);
-          request.setContent(Contents.bytes(data));
+            request.setContent(Contents.bytes(data));
             log.debug("[Init Report] Request: {}", request);
             serverExecute(request);
         } catch (Exception e) {
